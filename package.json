@@ -1,0 +1,14 @@
+{
+  "name": "next.js-razorpayintegration",
+  "version": "1.0.0",
+  "description": "razorpay payment-gateway integration",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "venu k",
+  "license": "ISC",
+  "dependencies": {
+    "@nestjs/cli": "^11.0.10"
+  }
+}
